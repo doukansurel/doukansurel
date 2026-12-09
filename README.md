@@ -88,4 +88,4 @@ AI-focused Software Engineer with a degree in Computer Engineering and **2+ year
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=doukansurel&show_icons=true&locale=en&layout=compact" alt="doukansurel" height="165" />
 </p>
 
-<p align="left"><img src="https://github-readme-streak-stats.herokuapp.com/?user=doukansurel" alt="doukansurel" /></p>
+<p align="left"><img src="https://streak-stats.demolab.com/?user=doukansurel" alt="doukansurel" /></p>
